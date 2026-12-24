@@ -1,34 +1,26 @@
 #EXTM3U
-#EXTINF:-1 tvg-name="FutbolLibre Stream" group-title="Primera División", 02:00 Primera División – Alajuelense vs Cartaginés ▾ – FutbolLibre Stream
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36
-https://10.ftlly.com/futv/mono.m3u8?token=7b2611b04b4b50b9a81870ddd5549c9b0e871681-fc-1798077571-1798059571
 #EXTINF:-1 tvg-name="FutbolLibre Stream" group-title="Varios", 02:00 Varios – Washington Wizards vs. Toronto Raptors ▾ – FutbolLibre Stream
 #EXTVLCOPT:http-referrer=https://streamtp99a.sbs/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://streamtp99a.sbs/
-https://khala.futvivosk.com/nba1/mono.m3u8?token=e621dea09511cc6b19926eff71082384052136e1-c9-1798077583-1798059583
-#EXTINF:-1 tvg-name="FutbolLibre Stream" group-title="Varios", 11:30 Varios – SportsCenter ▾ – FutbolLibre Stream
+https://khala.futvivosk.com/nba1/mono.m3u8?token=7027fefd545ee634646bd1d6db37fb19bfe1391e-27-1798093822-1798075822
+#EXTINF:-1 tvg-name="FutbolLibre Stream" group-title="Varios", 02:00 Varios – Orlando Magic vs. Sacramento Kings ▾ – FutbolLibre Stream
+#EXTVLCOPT:http-referrer=https://streamtp99a.sbs/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36
-https://14.ftlly.com/disney61/mono.m3u8?token=03f4d58228fe8b341d1bfdbbc8f8d83c98ab0401-e0-1798077699-1798059699
-#EXTINF:-1 tvg-name="FutbolLibre Stream" group-title="Supercopa de Arabia Saudita", 16:00 Supercopa de Arabia Saudita – Al-Ahli vs Al Nassr ▾ – FutbolLibre Stream
+#EXTVLCOPT:http-referrer=https://streamtp99a.sbs/
+https://khala.futvivosk.com/nba3/mono.m3u8?token=4eef4074b838358eeaab568ad28f99580561e70f-19-1798093833-1798075833
+#EXTINF:-1 tvg-name="FutbolLibre Stream" group-title="Varios", 02:00 Varios – Cleveland Cavaliers vs. New York Knicks ▾ – FutbolLibre Stream
+#EXTVLCOPT:http-referrer=https://streamtp99a.sbs/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36
-https://2.ftlly.com/foxdeportes/mono.m3u8?token=49b134c701f2a85dc6a59114ac7bebe4d9c1fc30-cc-1798077744-1798059744
-#EXTINF:-1 tvg-name="FutbolLibre Stream" group-title="Supercopa de Arabia Saudita", 16:00 Supercopa de Arabia Saudita – Al-Ahli vs Al Nassr ▾ – FutbolLibre Stream
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36
-https://14.ftlly.com/foxdeportes/mono.m3u8?token=373ce0552406d2894d7942856edb47fa2eacba23-1e-1798077755-1798059755
-#EXTINF:-1 tvg-name="FutbolLibre Stream" group-title="Supercopa de Arabia Saudita", 16:00 Supercopa de Arabia Saudita – Al-Ahli vs Al Nassr ▾ – FutbolLibre Stream
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36
-https://7.ftlly.com/foxdeportes/mono.m3u8?token=bb9ed60da2472a4c1d14101a3d09832913884593-c6-1798077767-1798059767
-#EXTINF:-1 tvg-name="FutbolLibre Stream" group-title="Supercopa de Arabia Saudita", 16:00 Supercopa de Arabia Saudita – Al-Ahli vs Al Nassr ▾ – FutbolLibre Stream
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36
-https://1.ftlly.com/foxsports2_usa/mono.m3u8?token=c2367f70ac80a195b1ae45e2cbd8b277e4714698-b7-1798077778-1798059778
+#EXTVLCOPT:http-referrer=https://streamtp99a.sbs/
+https://khala.futvivosk.com/nba2/mono.m3u8?token=3def71b5bb68e4981ff17690a7641aa710573fa0-60-1798093844-1798075844
 #EXTINF:-1 tvg-name="FutbolLibre Stream" group-title="Varios", 22:00 Varios – Inter vs. Lazio ▾ – FutbolLibre Stream
 #EXTVLCOPT:http-referrer=https://streamtp99a.sbs/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://streamtp99a.sbs/
-https://khala.futvivosk.com/dsports/mono.m3u8?token=24bdb8d3645adf455fa5ace5ca42dc9116b5132e-33-1798077834-1798059834
+https://khala.futvivosk.com/dsports/mono.m3u8?token=e311d1073338fcd7e5e92c1eda507e12654bcf78-40-1798094743-1798076743
 #EXTINF:-1 tvg-name="FutbolLibre Stream" group-title="Varios", 22:45 Varios – Sporting CP vs. Estoril ▾ – FutbolLibre Stream
 #EXTVLCOPT:http-referrer=https://streamtp99a.sbs/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://streamtp99a.sbs/
-https://khala.futvivosk.com/dsports2/mono.m3u8?token=0168ad6ad3c44a15774aed4e7616d5e1c575fee9-62-1798077860-1798059860
+https://khala.futvivosk.com/dsports2/mono.m3u8?token=cb4eb777aa52c76ece2ba4d02a597545dfb88cb6-f9-1798094783-1798076783
